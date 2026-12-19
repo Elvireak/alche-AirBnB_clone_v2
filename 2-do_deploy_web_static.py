@@ -3,7 +3,7 @@
 from fabric.api import env, put, run, settings
 from os.path import exists, basename
 
-env.hosts = ['3.82.229.182', '184.72.108.191']
+env.hosts = ['3.82.229.182']
 env.user = 'ubuntu'
 
 
